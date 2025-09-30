@@ -19,7 +19,7 @@
             Plugins
           </a>
           <form class="d-flex">
-            <input v-on:change="searchPlugins" v-model="search_input" class="form-control me-2" type="search"
+            <input @submit.prevent v-on:change="searchPlugins" v-model="search_input" class="form-control me-2" type="search"
               placeholder="Search" aria-label="Search">
           </form>
         </div>
